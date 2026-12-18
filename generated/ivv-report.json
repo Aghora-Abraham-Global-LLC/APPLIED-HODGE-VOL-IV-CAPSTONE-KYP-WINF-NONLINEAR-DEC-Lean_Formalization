@@ -1,0 +1,57 @@
+{
+  "archive": "AppliedHodgeVol4",
+  "edition": "v2.2-Quad-Final",
+  "preprint_doi": "10.5281/zenodo.25311973",
+  "software_doi": "10.5281/zenodo.25376215",
+  "audit_exe": "applied_hodge_vol4_audit",
+  "leanchecker_passed": true,
+  "theorem_count": 96,
+  "kernel_only": true,
+  "c5_and_modular_python_exact": {
+    "tau_1_to_12": [
+      1,
+      -24,
+      252,
+      -1472,
+      4830,
+      -6048,
+      -16744,
+      84480,
+      -113643,
+      -115920,
+      534612,
+      -370944
+    ],
+    "p24_0_to_7": [
+      1,
+      24,
+      324,
+      3200,
+      25650,
+      176256,
+      1073720,
+      5930496
+    ],
+    "c_1_to_6": {
+      "1": 196884,
+      "2": 21493760,
+      "3": 864299970,
+      "4": 20245856256,
+      "5": 333202640600,
+      "6": 4252023300096
+    },
+    "tau_mod_691_zero_defect": true
+  },
+  "python_ivv_stdout": [
+    "Build completed successfully (8 jobs).",
+    "[PASS 1/4] KYP: LMI=1.97e-31, mid200=3.51e-32, harm=8.63e-32, S2_1=3.24e-32, minw1=0.4820",
+    "[PASS 2/4] w_inf=0, S2_2 orth=3.14e-16, Mellin_D106=7.55e-32",
+    "[PASS 3/4] NL-DEC: divB<1e-29, GaussD<1e-29, split=0.2917->0.5736",
+    "[PASS 4/4] Borcherds c4=20245856256, c5=333202640600, c6=4252023300096, tau(1..12) mod 691=0",
+    "AUDIT PASS: 96 theorems in AppliedHodgeVol4 (KERNEL_ONLY, 0 sorry, 0 Classical.choice).",
+    "ALL 4/4 APPLIED HODGE VOL. IV CAPSTONE VERIFICATION CHECKS PASSED."
+  ],
+  "audit_exe_stdout": [
+    "AUDIT PASS: 96 theorems in AppliedHodgeVol4 (KERNEL_ONLY, 0 sorry, 0 Classical.choice)."
+  ]
+}

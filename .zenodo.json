@@ -1,0 +1,35 @@
+{
+  "title": "Applied Hodge-Jacobi Computational Physics Special Series Vol. IV: Grand Capstone - Lean 4.36.0 Formal Verification Archive",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC",
+      "orcid": "0009-0004-5288-3949"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25311973",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25376215",
+      "relation": "isCompiledBy",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "Lean 4.36.0",
+    "Discrete Exterior Calculus",
+    "Kalman-Yakubovich-Popov Passivity",
+    "Port-Hamiltonian Systems",
+    "w_(1+infinity) Jacobi Algebra",
+    "Mellin Principal Series",
+    "Nonlinear Maxwell DEC",
+    "Borcherds GKM Lifts",
+    "Dekker Double-Double D106"
+  ]
+}

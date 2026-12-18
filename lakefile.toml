@@ -1,0 +1,11 @@
+name = "AppliedHodgeVol4"
+version = "1.2.0"
+defaultTargets = ["AppliedHodgeVol4", "applied_hodge_vol4_audit"]
+
+[[lean_lib]]
+name = "AppliedHodgeVol4"
+
+[[lean_exe]]
+name = "applied_hodge_vol4_audit"
+root = "AppliedHodgeVol4Audit"
+supportInterpreter = true

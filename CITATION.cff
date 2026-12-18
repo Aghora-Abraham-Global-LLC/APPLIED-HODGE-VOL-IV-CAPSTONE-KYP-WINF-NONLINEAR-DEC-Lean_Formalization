@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4.36.0 verification archive, please cite Applied Hodge Vol. IV."
+title: "Applied Hodge-Jacobi Computational Physics Special Series Vol. IV - Lean 4.36.0 Formal Verification Archive"
+version: "2.2.0"
+date-released: 2026-12-18
+license: CC-BY-4.0
+authors:
+  - family-names: "Ghulam-e-Shah-e-Unmani"
+    given-names: "Arya Arunachala Ananda"
+    orcid: "https://orcid.org/0009-0004-5288-3949"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25311973"
+    description: "Preprint DOI (Live, v2.2-Quad-Final)"
+  - type: doi
+    value: "10.5281/zenodo.25376215"
+    description: "Companion Software DOI (Live)"

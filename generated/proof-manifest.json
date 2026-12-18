@@ -1,0 +1,493 @@
+{
+  "archive": "AppliedHodgeVol4",
+  "edition": "v2.2-Quad-Final",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "preprint_doi": "10.5281/zenodo.25311973",
+  "preprint_status": "LIVE",
+  "software_doi": "10.5281/zenodo.25376215",
+  "lean_doi": null,
+  "theorem_count": 96,
+  "kernel_only": true,
+  "theorems": [
+    {
+      "name": "AppliedHodgeVol4.anisotropic_m1_const_defect_witness",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.anisotropic_m1_harmonic_projection_ortho",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.applied_hodge_capstone_master_closure",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.applied_hodge_v4_borcherds_and_chronometry_closure",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.applied_hodge_v4_jacobi_and_nonlinear_closure",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.applied_hodge_v4_quad_final_closure",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.applied_hodge_v4_stinespring_and_passivity_closure",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.applied_hodge_vol1_to_vol3_subtotal_sync",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.binary32_ltcl_slot56_quantization_margin",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.borcherds_denominator_pq_coefficients_0_1",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.borcherds_e4_cubed_series_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.borcherds_gkm_leech_root_24_and_k3_tadpole",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.borcherds_gkm_moonshine_recursion_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.borcherds_hauptmodul_c1_to_c4_from_qdelta",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.borcherds_monster_c5_and_c6_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_hodge1_t3_betti_and_stiffness_rank",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_kyp_damped_coercivity_2x2",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_kyp_harmonic_nullspace_witness",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_kyp_midpoint_exact_balance",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_kyp_multi_step_telescope",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_kyp_port_output_identity",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_kyp_schur_stabilization_margin",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_kyp_unforced_lyapunov_decay",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_ampere_kerr_monotone_stiffness",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_beta0_linear_yee_limit",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_beta_sweep_monotone_witness",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_birefringence_difference_identity",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_cfl_instantaneous_bound",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_cumulative_gauss_balance",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_displacement_gauss_invariance",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_euler_heisenberg_quartic_inv",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_faraday_exactness_init",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_faraday_inductive_steps",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_field_parity_inversion",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_gauss_inductive_steps",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_hodge_weight_positivity",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_maxwell_divergence_cleaning",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_maxwell_energy_perturbation_bound",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_maxwell_monopole_invariance",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_nonlinear_poynting_flux_identity",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_port_hamiltonian_passivity",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_s2_subdivision_kyp_sizes",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_stiffness_3x3_nonneg",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_stiffness_quadratic_nonneg",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_stiffness_symmetric_bilinear",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_t3_unit_cube_coboundary_d1_d0_zero",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.dec_t3_unit_cube_coboundary_d2_d1_zero",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.doran_morgan_14_thin_arith_partition_sync",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.geodesic_s2_k0_cotangent_stiffness_nonneg",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.geodesic_s2_k0_kyp_dissipation",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.iautcl_chronometry_and_sagnac_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.ivv_apphodge_v4_01_gate",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.ivv_apphodge_v4_02_gate",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.ivv_apphodge_v4_03_gate",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.ivv_apphodge_v4_04_gate",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.k3_hilbert_euler_series_positivity",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.k3_p24_gottsche_inversion_0_to_7",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.k3_p24_inversion_8_to_11",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.mellin_bernoulli_asymptotic_coeffs",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.mellin_gamma_reflection_functional_eq",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.mellin_sinh_reflection_duality",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.mellin_stirling_shift_product_24",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.non_overlap_disjoint_lineage_audit",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.ramanujan_delta_mod691_and_k3_p24_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.ramanujan_tau_1_to_12_hecke_multiplicativity",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.ramanujan_tau_mod_691_full_1_to_12",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.s2_2_gauss_chord_secant_defect_order",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.s2_2_icosahedral_parity_orthogonality",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.s2_2_voronoi_area_defect_and_scale",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.sovereign_quad_kernel64_abi_and_morton_lanes",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.stinespring_kyp_parametric_2x2_schur",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.stinespring_kyp_rank2_bareiss_minors",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.stinespring_kyp_rank2_matrix_def",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.stinespring_kyp_rank2_quadratic_neg_def",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.symanzik_abelian_coercive_ring_2x2",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.symanzik_abelian_stiffness_nonneg",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.tetralogy_16_gates_completeness",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.tikhonov_backward_euler_contraction",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.tikhonov_backward_euler_energy_identity",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.unified_foundry_26_archives_1404_sync",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.vol1_helicity_yee_bridge_sync",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.vol2_geodesic_snf_bridge_sync",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_27_triple_and_12_prime_batch",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_area_preserving_symplectic_form",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_bracket_antisymmetric",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_casimir_trace_mode_commute",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_celestial_soft_sector_closure",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_central_virasoro_extension",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_degree_homogeneity",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_heisenberg_weyl_subalgebra",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_higher_spin_w3_bracket",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_jacobi_exact",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_poisson_derivation_product",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_raising_weight_action",
+      "axioms": ["propext"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_wedge_subalgebra_closed",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    },
+    {
+      "name": "AppliedHodgeVol4.w_inf_weight2_witt_virasoro_jacobi",
+      "axioms": ["propext", "Quot.sound"],
+      "kernel_only": true
+    }
+  ]
+}
